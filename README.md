@@ -67,11 +67,9 @@ Click any image to open it in full size.
 ### 1️⃣ Workforce Overview
 
 <p align="center">
-  <a href="assets/dashboard/workforce-overview.png">
-    <img src="assets/dashboard/workforce-overview.png" alt="Workforce Overview Dashboard" width="900">
-  </a>
-</p>
+  <img width="2688" height="1516" alt="Page 1" src="https://github.com/user-attachments/assets/0855cd23-4861-4b6f-aedc-1106fcbd854d" />
 
+  
 *Headcount, active employees, attrition, tenure and gender mix, with department, location and hiring-trend views.*
 
 ---
@@ -79,10 +77,8 @@ Click any image to open it in full size.
 ### 2️⃣ Attrition & Retention Analysis
 
 <p align="center">
-  <a href="assets/dashboard/attrition-retention.png">
-    <img src="assets/dashboard/attrition-retention.png" alt="Attrition and Retention Analysis Dashboard" width="900">
-  </a>
-</p>
+  <img width="2688" height="1524" alt="Page 2" src="https://github.com/user-attachments/assets/715c37b5-114a-4531-80aa-28ec309c67bf" />
+
 
 *Attrition and retention KPIs with breakdowns by department, gender and location, plus a high-risk segment treemap.*
 
@@ -91,10 +87,8 @@ Click any image to open it in full size.
 ### 3️⃣ Compensation & Salary Analytics
 
 <p align="center">
-  <a href="assets/dashboard/compensation-salary.png">
-    <img src="assets/dashboard/compensation-salary.png" alt="Compensation and Salary Analytics Dashboard" width="900">
-  </a>
-</p>
+  <img width="2688" height="1518" alt="Page 3" src="https://github.com/user-attachments/assets/b621e707-141a-48ad-8f51-f2d4f3f788fa" />
+
 
 *Payroll and salary KPIs, distribution by band, department, job level and gender, and salary versus experience.*
 
@@ -103,10 +97,8 @@ Click any image to open it in full size.
 ### 4️⃣ Performance & Promotion Analytics
 
 <p align="center">
-  <a href="assets/dashboard/performance-promotion.png">
-    <img src="assets/dashboard/performance-promotion.png" alt="Performance and Promotion Analytics Dashboard" width="900">
-  </a>
-</p>
+ <img width="2688" height="1514" alt="Page 4" src="https://github.com/user-attachments/assets/c70a48bc-d935-4025-ab97-dd54069d294e" />
+
 
 *Ratings, promotions, high performers and training completion, with a talent scorecard by department.*
 
@@ -115,10 +107,7 @@ Click any image to open it in full size.
 ### 5️⃣ Executive HR Summary
 
 <p align="center">
-  <a href="assets/dashboard/executive-summary.png">
-    <img src="assets/dashboard/executive-summary.png" alt="Executive HR Summary Dashboard" width="900">
-  </a>
-</p>
+  <img width="2688" height="1514" alt="Page 5" src="https://github.com/user-attachments/assets/d34adde4-0ef1-4b54-b140-e57e1f774d01" />
 
 *A leadership view combining headline KPIs, the employee lifecycle funnel, workforce cost, and a department health scorecard.*
 
